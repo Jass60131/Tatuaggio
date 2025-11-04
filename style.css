@@ -1,0 +1,172 @@
+:root {
+    --primary-color: #3f51b5;
+    --like-color: #4CAF50;
+    --dislike-color: #F44336;
+    --text-color: #333;
+    --bg-color: #f8f8f8;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+}
+
+header {
+    padding: 20px 10px;
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+p {
+    margin: 5px 0;
+}
+
+#app-container {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 70vh;
+}
+
+.font-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 30px 20px;
+    width: 90%; /* Perfetto per mobile */
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.tattoo-text {
+    font-size: 3rem; /* Grande per visibilità */
+    margin: 30px 0 10px 0; /* Ridotto il margine inferiore per fare spazio al nome del font */
+    padding: 10px;
+    min-height: 150px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    word-wrap: break-word;
+    line-height: 1.2;
+}
+
+.font-info {
+    font-style: italic;
+    color: #666;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.action-button {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    flex-grow: 1;
+}
+
+#like-button {
+    background-color: var(--like-color);
+    color: white;
+}
+
+#dislike-button {
+    background-color: var(--dislike-color);
+    color: white;
+}
+
+#like-button:hover { background-color: #43a047; }
+#dislike-button:hover { background-color: #e53935; }
+
+/* Sezione Risultati */
+#result-section {
+    padding: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#liked-fonts-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.liked-font-display {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.liked-font-display .tattoo-text {
+    font-size: 2rem;
+    margin: 5px 0;
+    min-height: auto;
+}
+
+.final-message {
+    margin-top: 20px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+#restart-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* --- CLASSI AGGIUNTE PER MOSTRARE IL NOME DEL FONT --- */
+
+/* Stile per il nome del font sotto la scritta del tatuaggio */
+.current-font-name {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: -10px; /* Sposta più vicino alla scritta */
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* Stile per il nome del font nella sezione risultati */
+.liked-font-info {
+    font-size: 0.8rem;
+    color: #999;
+    margin: 5px 0 0 0;
+    font-style: normal;
+}
