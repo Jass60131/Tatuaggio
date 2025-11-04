@@ -1,50 +1,45 @@
 // La frase per il tatuaggio
 const TATTOO_PHRASE = "Ubi tu, ibi ego.";
 
-// Lista ESTESA di font corsivi/scrittura a mano da Google Fonts (TOTALE: Oltre 35)
+// Lista di 30 NUOVI font calligrafici/scrittura a mano (totale 30)
 const CURSIVE_FONTS = [
-    // Corsivi Eleganti e Classici
-    { name: "Dancing Script", style: "'Dancing Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" },
-    { name: "Great Vibes", style: "'Great Vibes', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" },
-    { name: "Sacramento", style: "'Sacramento', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Sacramento&display=swap" },
-    { name: "Parisienne", style: "'Parisienne', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Parisienne&display=swap" },
-    { name: "Pinyon Script", style: "'Pinyon Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" },
-    { name: "Allura", style: "'Allura', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Allura&display=swap" },
-    { name: "Alex Brush", style: "'Alex Brush', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" },
-    { name: "Italianno", style: "'Italianno', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Italianno&display=swap" },
-    { name: "Tangerine", style: "'Tangerine', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" },
-    { name: "Qwigley", style: "'Qwigley', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Qwigley&display=swap" },
-    { name: "Herr Von Muellerhoff", style: "'Herr Von Muellerhoff', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&display=swap" },
+    // Nuovi Corsivi Eleganti / Formali
+    { name: "Style Script", style: "'Style Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Style+Script&display=swap" },
+    { name: "Beau Rivage", style: "'Beau Rivage', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Beau+Rivage&display=swap" },
+    { name: "Eugenia", style: "'Eugenia', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Eugenia&display=swap" },
+    { name: "Mervale Script", style: "'Mervale Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Mervale+Script&display=swap" },
+    { name: "Fleur De Leah", style: "'Fleur De Leah', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap" },
+    { name: "Mrs Saint Delafield", style: "'Mrs Saint Delafield', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap" },
     
-    // Stili più "Fatti a Mano" / Casual
-    { name: "Cookie", style: "'Cookie', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Cookie&display=swap" },
-    { name: "Bad Script", style: "'Bad Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Bad+Script&display=swap" },
-    { name: "Homemade Apple", style: "'Homemade Apple', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap" },
-    { name: "Caveat", style: "'Caveat', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" },
-    { name: "Zeyada", style: "'Zeyada', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Zeyada&display=swap" },
-    { name: "Just Another Hand", style: "'Just Another Hand', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Just+Another+Hand&display=swap" },
-    { name: "La Belle Aurore", style: "'La Belle Aurore', cursive", importUrl: "https://fonts.googleapis.com/css2?family=La+Belle+Aurore&display=swap" },
-    { name: "Calligraffitti", style: "'Calligraffitti', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Calligraffitti&display=swap" },
-    { name: "Shadows Into Light", style: "'Shadows Into Light', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" },
-    { name: "Waiting for the Sunrise", style: "'Waiting for the Sunrise', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Waiting+for+the+Sunrise&display=swap" },
-    { name: "Indie Flower", style: "'Indie Flower', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" },
-    { name: "Kalam", style: "'Kalam', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" },
+    // Nuovi Stili Penna / Scrittura a Mano Naturale
+    { name: "Kristi", style: "'Kristi', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Kristi&display=swap" },
+    { name: "Cedarville Cursive", style: "'Cedarville Cursive', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap" },
+    { name: "Dawning of a New Day", style: "'Dawning of a New Day', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Dawning+of+a+New+Day&display=swap" },
+    { name: "Covered By Your Grace", style: "'Covered By Your Grace', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap" },
+    { name: "Handlee", style: "'Handlee', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Handlee&display=swap" },
+    { name: "Neucha", style: "'Neucha', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Neucha&display=swap" },
+    { name: "Redacted Script", style: "'Redacted Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Redacted+Script&display=swap" }, // MOLTO UNICO
     
-    // Stili più "Brush" / Moderni
-    { name: "Pacifico", style: "'Pacifico', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Pacifico&display=swap" },
-    { name: "Satisfy", style: "'Satisfy', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Satisfy&display=swap" },
-    { name: "Yellowtail", style: "'Yellowtail', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Yellowtail&display=swap" },
-    { name: "Rochester", style: "'Rochester', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Rochester&display=swap" },
-    { name: "Montez", style: "'Montez', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Montez&display=swap" },
-    { name: "Reenie Beanie", style: "'Reenie Beanie', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" },
-    { name: "Bilbo Swash Caps", style: "'Bilbo Swash Caps', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Bilbo+Swash+Caps&display=swap" },
-    { name: "Norican", style: "'Norican', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Norican&display=swap" },
+    // Nuovi Stili Pennello / Bold
+    { name: "Meow Script", style: "'Meow Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Meow+Script&display=swap" }, // Più moderno e spesso
+    { name: "Leckerli One", style: "'Leckerli One', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Leckerli+One&display=swap" },
+    { name: "Kolker Brush", style: "'Kolker Brush', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Kolker+Brush&display=swap" },
+    { name: "Water Brush", style: "'Water Brush', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Water+Brush&display=swap" },
+    { name: "Caramel", style: "'Caramel', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Caramel&display=swap" },
     
-    // Stili unici
-    { name: "Amatic SC", style: "'Amatic SC', sans-serif", importUrl: "https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" },
-    { name: "Nanum Pen Script", style: "'Nanum Pen Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" },
-    { name: "Gochi Hand", style: "'Gochi Hand', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap" },
-    { name: "Liu Jian Mao Cao", style: "'Liu Jian Mao Cao', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Liu+Jian+Mao+Cao&display=swap" },
+    // Nuovi Stili Giocosi / Unici
+    { name: "Love Light", style: "'Love Light', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Love+Light&display=swap" },
+    { name: "Euphoria Script", style: "'Euphoria Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Euphoria+Script&display=swap" },
+    { name: "League Script", style: "'League Script', cursive", importUrl: "https://fonts.googleapis.com/css2?family=League+Script&display=swap" },
+    { name: "Send Flowers", style: "'Send Flowers', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Send+Flowers&display=swap" },
+    { name: "Island Moments", style: "'Island Moments', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Island+Moments&display=swap" },
+    { name: "Cherish", style: "'Cherish', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Cherish&display=swap" },
+    { name: "Bonheur Royale", style: "'Bonheur Royale', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Bonheur+Royale&display=swap" },
+    { name: "Mr Bedfort", style: "'Mr Bedfort', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Mr+Bedfort&display=swap" },
+    { name: "Devonshire", style: "'Devonshire', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Devonshire&display=swap" },
+    { name: "Grey Qo", style: "'Grey Qo', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Grey+Qo&display=swap" },
+    { name: "Licorice", style: "'Licorice', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Licorice&display=swap" },
+    { name: "Oooh Baby", style: "'Oooh Baby', cursive", importUrl: "https://fonts.googleapis.com/css2?family=Oooh+Baby&display=swap" },
 ];
 
 let currentFontIndex = 0;
